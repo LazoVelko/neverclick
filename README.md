@@ -160,7 +160,7 @@ Press `;` when the hints are up to switch into grid mode.
 
 #### 4. Open the configuration window from the tray icon.
 
-![The Neverclick tray icon, which opens the configuration window when clicked](https://github.com/user-attachments/assets/7f5c0935-20e8-4066-8417-6ed2794396c6)
+![The Neverclick tray icon, which opens the configuration window when clicked](https://github.com/user-attachments/assets/fc872643-1525-4c9a-b331-88d2ec17c40c)
 
 # And there's more...
 

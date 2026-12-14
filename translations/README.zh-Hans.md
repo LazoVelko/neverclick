@@ -175,7 +175,7 @@ https://github.com/user-attachments/assets/698ead2e-8dca-4443-a61b-1352a9e0c492
 
 <div align="center">
   <a href="https://discord.gg/mJQ3KpsqP9">
-    <img src="https://img.shields.io/badge/%E5%8A%A0%E5%85%A5%20%20Discord%20%20%E6%9C%8D%E5%8A%A1%E5%99%A8-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="加入 Discord 服务器" height="45"/>
+    <img src="https://img.shields.io/badge/%E5%8A%A0%E5%85%A5%20%20Discord%20%20%E6%9C%8D%E5%8A%A1%E5%99%A8-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="加入 Discord 服务器" width="289"/>
   </a>
 </div>
 
@@ -273,13 +273,13 @@ https://github.com/user-attachments/assets/698ead2e-8dca-4443-a61b-1352a9e0c492
 
 <div align="center">
 <a href="https://www.neverclick.com/">
-  <img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20Windows%20%E7%89%88-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="下载 Windows 版" height="45" />
+  <img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20Windows%20%E7%89%88-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="下载 Windows 版" width="219" />
 </a>
 </div>
 
 <div align="center">
 <a href="https://buy.stripe.com/dRmdR98CBamu3z46xweME00">
-  <img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%E6%9C%AC%E9%A1%B9%E7%9B%AE-8957E5?style=for-the-badge&logoColor=white" alt="支持本项目" height="45"/>
+  <img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%E6%9C%AC%E9%A1%B9%E7%9B%AE-8957E5?style=for-the-badge&logoColor=white" alt="支持本项目" width="129"/>
 </a>
 </div>
 

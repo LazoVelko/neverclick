@@ -175,7 +175,7 @@ https://github.com/user-attachments/assets/698ead2e-8dca-4443-a61b-1352a9e0c492
 
 <div align="center">
   <a href="https://discord.gg/mJQ3KpsqP9">
-    <img src="https://img.shields.io/badge/Discord%20%20Server%20%20beitreten-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Server beitreten" height="45"/>
+    <img src="https://img.shields.io/badge/Discord%20%20Server%20%20beitreten-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Server beitreten" width="401"/>
   </a>
 </div>
 
@@ -273,13 +273,13 @@ Es soll ein abstrakter Mauszeiger sein, aber auch der Buchstabe „N“, wenn ma
 
 <div align="center">
 <a href="https://www.neverclick.com/">
-  <img src="https://img.shields.io/badge/Download%20f%C3%BCr%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download für Windows" height="45" />
+  <img src="https://img.shields.io/badge/Download%20f%C3%BCr%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download für Windows" width="331" />
 </a>
 </div>
 
 <div align="center">
 <a href="https://buy.stripe.com/dRmdR98CBamu3z46xweME00">
-  <img src="https://img.shields.io/badge/Projekt%20unterst%C3%BCtzen-8957E5?style=for-the-badge&logoColor=white" alt="Projekt unterstützen" height="45"/>
+  <img src="https://img.shields.io/badge/Projekt%20unterst%C3%BCtzen-8957E5?style=for-the-badge&logoColor=white" alt="Projekt unterstützen" width="309"/>
 </a>
 </div>
 

@@ -175,7 +175,7 @@ https://github.com/user-attachments/assets/698ead2e-8dca-4443-a61b-1352a9e0c492
 
 <div align="center">
   <a href="https://discord.gg/mJQ3KpsqP9">
-    <img src="https://img.shields.io/badge/Entre%20%20no%20%20servidor%20%20do%20%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Entre no servidor do Discord" height="45"/>
+    <img src="https://img.shields.io/badge/Entre%20%20no%20%20servidor%20%20do%20%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Entre no servidor do Discord" width="472"/>
   </a>
 </div>
 
@@ -273,13 +273,13 @@ A ideia é ser um cursor do mouse abstrato, mas também a letra “N” quando v
 
 <div align="center">
 <a href="https://www.neverclick.com/">
-  <img src="https://img.shields.io/badge/Baixar%20para%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar para Windows" height="45" />
+  <img src="https://img.shields.io/badge/Baixar%20para%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar para Windows" width="303" />
 </a>
 </div>
 
 <div align="center">
 <a href="https://buy.stripe.com/dRmdR98CBamu3z46xweME00">
-  <img src="https://img.shields.io/badge/Apoie%20este%20projeto-8957E5?style=for-the-badge&logoColor=white" alt="Apoie este projeto" height="45"/>
+  <img src="https://img.shields.io/badge/Apoie%20este%20projeto-8957E5?style=for-the-badge&logoColor=white" alt="Apoie este projeto" width="269"/>
 </a>
 </div>
 

@@ -175,7 +175,7 @@ https://github.com/user-attachments/assets/698ead2e-8dca-4443-a61b-1352a9e0c492
 
 <div align="center">
   <a href="https://discord.gg/mJQ3KpsqP9">
-    <img src="https://img.shields.io/badge/%D0%9F%D1%80%D0%B8%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%20%D0%BA%20%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Присоединиться к Discord" height="45"/>
+    <img src="https://img.shields.io/badge/%D0%9F%D1%80%D0%B8%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%20%D0%BA%20%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Присоединиться к Discord" width="419"/>
   </a>
 </div>
 
@@ -273,13 +273,13 @@ https://github.com/user-attachments/assets/698ead2e-8dca-4443-a61b-1352a9e0c492
 
 <div align="center">
 <a href="https://www.neverclick.com/">
-  <img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Скачать для Windows" height="45" />
+  <img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Скачать для Windows" width="308" />
 </a>
 </div>
 
 <div align="center">
 <a href="https://buy.stripe.com/dRmdR98CBamu3z46xweME00">
-  <img src="https://img.shields.io/badge/%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82-8957E5?style=for-the-badge&logoColor=white" alt="Поддержать проект" height="45"/>
+  <img src="https://img.shields.io/badge/%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82-8957E5?style=for-the-badge&logoColor=white" alt="Поддержать проект" width="282"/>
 </a>
 </div>
 

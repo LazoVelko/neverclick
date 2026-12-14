@@ -175,7 +175,7 @@ https://github.com/user-attachments/assets/698ead2e-8dca-4443-a61b-1352a9e0c492
 
 <div align="center">
   <a href="https://discord.gg/mJQ3KpsqP9">
-    <img src="https://img.shields.io/badge/Rejoindre%20%20le%20%20serveur%20%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Rejoindre le serveur Discord" height="45"/>
+    <img src="https://img.shields.io/badge/Rejoindre%20%20le%20%20serveur%20%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Rejoindre le serveur Discord" width="461"/>
   </a>
 </div>
 
@@ -273,13 +273,13 @@ Il représente un curseur de souris abstrait, mais aussi la lettre « N » qua
 
 <div align="center">
 <a href="https://www.neverclick.com/">
-  <img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20pour%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger pour Windows" height="45" />
+  <img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20pour%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger pour Windows" width="374" />
 </a>
 </div>
 
 <div align="center">
 <a href="https://buy.stripe.com/dRmdR98CBamu3z46xweME00">
-  <img src="https://img.shields.io/badge/Soutenir%20ce%20projet-8957E5?style=for-the-badge&logoColor=white" alt="Soutenir ce projet" height="45"/>
+  <img src="https://img.shields.io/badge/Soutenir%20ce%20projet-8957E5?style=for-the-badge&logoColor=white" alt="Soutenir ce projet" width="271"/>
 </a>
 </div>
 

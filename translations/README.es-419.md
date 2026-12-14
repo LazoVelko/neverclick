@@ -175,7 +175,7 @@ https://github.com/user-attachments/assets/698ead2e-8dca-4443-a61b-1352a9e0c492
 
 <div align="center">
   <a href="https://discord.gg/mJQ3KpsqP9">
-    <img src="https://img.shields.io/badge/%C3%9Anete%20%20al%20%20servidor%20%20de%20%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Únete al servidor de Discord" height="45"/>
+    <img src="https://img.shields.io/badge/%C3%9Anete%20%20al%20%20servidor%20%20de%20%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Únete al servidor de Discord" width="464"/>
   </a>
 </div>
 
@@ -273,13 +273,13 @@ Quiere ser un cursor del mouse abstracto, pero también la letra “N” cuando 
 
 <div align="center">
 <a href="https://www.neverclick.com/">
-  <img src="https://img.shields.io/badge/Descargar%20para%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar para Windows" height="45" />
+  <img src="https://img.shields.io/badge/Descargar%20para%20Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar para Windows" width="350" />
 </a>
 </div>
 
 <div align="center">
 <a href="https://buy.stripe.com/dRmdR98CBamu3z46xweME00">
-  <img src="https://img.shields.io/badge/Apoya%20este%20proyecto-8957E5?style=for-the-badge&logoColor=white" alt="Apoya este proyecto" height="45"/>
+  <img src="https://img.shields.io/badge/Apoya%20este%20proyecto-8957E5?style=for-the-badge&logoColor=white" alt="Apoya este proyecto" width="290"/>
 </a>
 </div>
 

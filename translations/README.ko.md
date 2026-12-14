@@ -175,7 +175,7 @@ https://github.com/user-attachments/assets/698ead2e-8dca-4443-a61b-1352a9e0c492
 
 <div align="center">
   <a href="https://discord.gg/mJQ3KpsqP9">
-    <img src="https://img.shields.io/badge/Discord%20%20%EC%84%9C%EB%B2%84%20%20%EC%B0%B8%EC%97%AC-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord 서버 참여" height="45"/>
+    <img src="https://img.shields.io/badge/Discord%20%20%EC%84%9C%EB%B2%84%20%20%EC%B0%B8%EC%97%AC-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord 서버 참여" width="274"/>
   </a>
 </div>
 
@@ -273,13 +273,13 @@ https://github.com/user-attachments/assets/698ead2e-8dca-4443-a61b-1352a9e0c492
 
 <div align="center">
 <a href="https://www.neverclick.com/">
-  <img src="https://img.shields.io/badge/Windows%EC%9A%A9%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows용 다운로드" height="45" />
+  <img src="https://img.shields.io/badge/Windows%EC%9A%A9%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows용 다운로드" width="251" />
 </a>
 </div>
 
 <div align="center">
 <a href="https://buy.stripe.com/dRmdR98CBamu3z46xweME00">
-  <img src="https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%ED%9B%84%EC%9B%90%ED%95%98%EA%B8%B0-8957E5?style=for-the-badge&logoColor=white" alt="프로젝트 후원하기" height="45"/>
+  <img src="https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%ED%9B%84%EC%9B%90%ED%95%98%EA%B8%B0-8957E5?style=for-the-badge&logoColor=white" alt="프로젝트 후원하기" width="198"/>
 </a>
 </div>
 

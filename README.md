@@ -10,6 +10,8 @@
 
 [Download](https://www.neverclick.com/) • [Docs](https://www.neverclick.com/docs) • [Discord](https://discord.gg/mJQ3KpsqP9) • [Twitter/X](https://x.com/LazoVelko) • [Reddit](https://www.reddit.com/r/neverclick/)
 
+**English** · [Deutsch](translations/README.de.md) · [Español](translations/README.es-419.md) · [Français](translations/README.fr.md) · [日本語](translations/README.ja.md) · [한국어](translations/README.ko.md) · [Português (Brasil)](translations/README.pt-BR.md) · [Русский](translations/README.ru.md) · [简体中文](translations/README.zh-Hans.md)
+
 Neverclick is a desktop application for performing mouse actions with your keyboard.
 
 </div>
@@ -195,9 +197,9 @@ Yes.
 
 Yes, and yes.
 
-### Does Neverclick work with non-English languages?
+### Does Neverclick work in other languages?
 
-Yes. Hints use your keyboard's language. The settings UI itself is English-only for now.
+Yes. Neverclick is available in English, German, Spanish, French, Japanese, Korean, Portuguese, Russian and Simplified Chinese. Hints use the letters of your keyboard layout, so you can type them in any language.
 
 ### Does it support Dvorak?
 

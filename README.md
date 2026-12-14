@@ -28,30 +28,30 @@ https://github.com/user-attachments/assets/5ae876be-0f65-40cd-8355-5e26ee2f0faa
 
 ### Window mode vs Full Screen mode
 
-Hit `Tab` to toggle between Window mode and Full Screen mode.
+Hit <kbd>Tab</kbd> to toggle between Window mode and Full Screen mode.
 
 https://github.com/user-attachments/assets/3e36e752-6b12-40b6-bc3a-bfdb928aecdc
 
 ### Easily switch between windows.
 
-Use `Shift` + `W`/`A`/`S`/`D` to switch between windows in Window mode.
+Use <kbd>Shift</kbd> + <kbd>W</kbd>/<kbd>A</kbd>/<kbd>S</kbd>/<kbd>D</kbd> to switch between windows in Window mode.
 
 https://github.com/user-attachments/assets/0d8f1f6d-286b-4d5e-95c0-f869d306cff4
 
 ### Other ways to switch between windows:
 
-- Use `Shift` + `Q` and `Shift` + `E` to cycle through overlapping windows.
-- Use `Shift` + `Z` to switch into the window behind the currently active one.
+- Use <kbd>Shift</kbd> + <kbd>Q</kbd> and <kbd>Shift</kbd> + <kbd>E</kbd> to cycle through overlapping windows.
+- Use <kbd>Shift</kbd> + <kbd>Z</kbd> to switch into the window behind the currently active one.
 
 ### Jump to the beginning or end of a word.
 
-Use the arrow keys (or `Shift` + `J` `I` `L` `K`) to snap the target to the edge of the bounding box.
+Use the arrow keys (or <kbd>Shift</kbd> + <kbd>J</kbd> <kbd>I</kbd> <kbd>L</kbd> <kbd>K</kbd>) to snap the target to the edge of the bounding box.
 
 https://github.com/user-attachments/assets/5c8559fe-598c-4c3f-89a5-22b54eb4a132
 
 ### Click anywhere in between.
 
-Press a number row key (`1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`) to position the target.
+Press a number row key (<kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd>, <kbd>4</kbd>, <kbd>5</kbd>, <kbd>6</kbd>, <kbd>7</kbd>, <kbd>8</kbd>, <kbd>9</kbd>) to position the target.
 
 https://github.com/user-attachments/assets/e0d03e62-65cf-4a60-9720-07225389f57f
 
@@ -63,15 +63,15 @@ https://github.com/user-attachments/assets/e33928f0-ca8a-486e-a02f-10b82e8c3a08
 
 ### Select multiple hints at once.
 
-Press `Ctrl` + `D` to enter Dual Select mode to select 2 hints.
+Press <kbd>Ctrl</kbd> + <kbd>D</kbd> to enter Dual Select mode to select 2 hints.
 
-Press `Ctrl` + `M` to enter Multi Select mode to select multiple hints. Press `Enter` to finish.
+Press <kbd>Ctrl</kbd> + <kbd>M</kbd> to enter Multi Select mode to select multiple hints. Press <kbd>Enter</kbd> to finish.
 
 https://github.com/user-attachments/assets/4c1843ac-636d-4a00-a9be-3ead30fca65f
 
 ### Select hints along a path.
 
-Press `Ctrl` + `P` to enter Path mode. Select 2 or more hints. All the hints between them will be selected automatically. Press `Enter` to finish.
+Press <kbd>Ctrl</kbd> + <kbd>P</kbd> to enter Path mode. Select 2 or more hints. All the hints between them will be selected automatically. Press <kbd>Enter</kbd> to finish.
 
 https://github.com/user-attachments/assets/d325c2aa-931a-4977-bdd5-2686000cd399
 
@@ -142,13 +142,13 @@ Neverclick Vision is the default vision mode.
 
 Clairvoyance makes for a good backup to Neverclick Vision.
 
-Press `[` when the hints are up to switch into Clairvoyance mode.
+Press <kbd>[</kbd> when the hints are up to switch into Clairvoyance mode.
 
 ![Clairvoyance mode detecting UI elements via operating system accessibility APIs](https://github.com/user-attachments/assets/4e951f3d-8bf8-4a4e-9b23-83a5e6be7e85)
 
 **Grid** mode spaces hints evenly across the screen. It's useful for clicking blank areas, like right-clicking the desktop.
 
-Press `;` when the hints are up to switch into grid mode.
+Press <kbd>;</kbd> when the hints are up to switch into grid mode.
 
 ![Grid mode spacing hints evenly across the screen for clicking blank areas](https://github.com/user-attachments/assets/e4e3349e-60d5-4aeb-857e-f7727b690f32)
 
@@ -160,7 +160,7 @@ Press `;` when the hints are up to switch into grid mode.
 
 ![The Neverclick installer running on Windows](https://github.com/user-attachments/assets/9a4b6992-48b6-44b5-a7a1-70c880409afa)
 
-#### 3. Verify that it works by pressing `Ctrl` + `Enter` to activate the Left Click Tool.
+#### 3. Verify that it works by pressing <kbd>Ctrl</kbd> + <kbd>Enter</kbd> to activate the Left Click Tool.
 
 #### 4. Open the configuration window from the tray icon.
 

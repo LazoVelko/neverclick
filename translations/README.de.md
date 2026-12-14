@@ -28,30 +28,30 @@ https://github.com/user-attachments/assets/5ae876be-0f65-40cd-8355-5e26ee2f0faa
 
 ### Fenstermodus und Vollbildmodus
 
-Mit `Tab` wechselst du zwischen Fenstermodus und Vollbildmodus.
+Mit <kbd>Tab</kbd> wechselst du zwischen Fenstermodus und Vollbildmodus.
 
 https://github.com/user-attachments/assets/3e36e752-6b12-40b6-bc3a-bfdb928aecdc
 
 ### Einfach zwischen Fenstern wechseln.
 
-Im Fenstermodus wechselst du mit `Umschalt` + `W`/`A`/`S`/`D` zwischen Fenstern.
+Im Fenstermodus wechselst du mit <kbd>Umschalt</kbd> + <kbd>W</kbd>/<kbd>A</kbd>/<kbd>S</kbd>/<kbd>D</kbd> zwischen Fenstern.
 
 https://github.com/user-attachments/assets/0d8f1f6d-286b-4d5e-95c0-f869d306cff4
 
 ### Weitere Möglichkeiten, zwischen Fenstern zu wechseln:
 
-- Mit `Umschalt` + `Q` und `Umschalt` + `E` blätterst du durch überlappende Fenster.
-- Mit `Umschalt` + `Z` wechselst du in das Fenster hinter dem gerade aktiven.
+- Mit <kbd>Umschalt</kbd> + <kbd>Q</kbd> und <kbd>Umschalt</kbd> + <kbd>E</kbd> blätterst du durch überlappende Fenster.
+- Mit <kbd>Umschalt</kbd> + <kbd>Z</kbd> wechselst du in das Fenster hinter dem gerade aktiven.
 
 ### Zum Anfang oder Ende eines Wortes springen.
 
-Mit den Pfeiltasten (oder `Umschalt` + `J` `I` `L` `K`) rastet der Zielpunkt am Rand des Begrenzungsrahmens ein.
+Mit den Pfeiltasten (oder <kbd>Umschalt</kbd> + <kbd>J</kbd> <kbd>I</kbd> <kbd>L</kbd> <kbd>K</kbd>) rastet der Zielpunkt am Rand des Begrenzungsrahmens ein.
 
 https://github.com/user-attachments/assets/5c8559fe-598c-4c3f-89a5-22b54eb4a132
 
 ### Überall dazwischen klicken.
 
-Drücke eine Taste der Zahlenreihe (`1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`), um den Zielpunkt zu positionieren.
+Drücke eine Taste der Zahlenreihe (<kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd>, <kbd>4</kbd>, <kbd>5</kbd>, <kbd>6</kbd>, <kbd>7</kbd>, <kbd>8</kbd>, <kbd>9</kbd>), um den Zielpunkt zu positionieren.
 
 https://github.com/user-attachments/assets/e0d03e62-65cf-4a60-9720-07225389f57f
 
@@ -63,15 +63,15 @@ https://github.com/user-attachments/assets/e33928f0-ca8a-486e-a02f-10b82e8c3a08
 
 ### Mehrere Kürzel auf einmal auswählen.
 
-Mit `Strg` + `D` startest du die Doppelauswahl und wählst 2 Kürzel aus.
+Mit <kbd>Strg</kbd> + <kbd>D</kbd> startest du die Doppelauswahl und wählst 2 Kürzel aus.
 
-Mit `Strg` + `M` startest du die Mehrfachauswahl und wählst mehrere Kürzel aus. Mit `Eingabe` schließt du ab.
+Mit <kbd>Strg</kbd> + <kbd>M</kbd> startest du die Mehrfachauswahl und wählst mehrere Kürzel aus. Mit <kbd>Eingabe</kbd> schließt du ab.
 
 https://github.com/user-attachments/assets/4c1843ac-636d-4a00-a9be-3ead30fca65f
 
 ### Kürzel entlang eines Pfads auswählen.
 
-Mit `Strg` + `P` startest du die Pfadauswahl. Wähle 2 oder mehr Kürzel aus. Alle Kürzel dazwischen werden automatisch ausgewählt. Mit `Eingabe` schließt du ab.
+Mit <kbd>Strg</kbd> + <kbd>P</kbd> startest du die Pfadauswahl. Wähle 2 oder mehr Kürzel aus. Alle Kürzel dazwischen werden automatisch ausgewählt. Mit <kbd>Eingabe</kbd> schließt du ab.
 
 https://github.com/user-attachments/assets/d325c2aa-931a-4977-bdd5-2686000cd399
 
@@ -142,13 +142,13 @@ Die Neverclick-Bilderkennung ist der Standardmodus.
 
 Hellsehen ist eine gute Ausweichlösung zur Neverclick-Bilderkennung.
 
-Drücke `[`, während die Kürzel angezeigt werden, um in den Hellsehmodus zu wechseln.
+Drücke <kbd>[</kbd>, während die Kürzel angezeigt werden, um in den Hellsehmodus zu wechseln.
 
 ![Der Hellsehmodus erkennt UI-Elemente über die Barrierefreiheits-APIs des Betriebssystems](https://github.com/user-attachments/assets/4e951f3d-8bf8-4a4e-9b23-83a5e6be7e85)
 
 Der **Rastermodus** verteilt Kürzel gleichmäßig über den Bildschirm. Das ist praktisch, um auf leere Flächen zu klicken, etwa für einen Rechtsklick auf den Desktop.
 
-Drücke `;`, während die Kürzel angezeigt werden, um in den Rastermodus zu wechseln.
+Drücke <kbd>;</kbd>, während die Kürzel angezeigt werden, um in den Rastermodus zu wechseln.
 
 ![Der Rastermodus verteilt Kürzel gleichmäßig über den Bildschirm, um auf leere Flächen zu klicken](https://github.com/user-attachments/assets/e4e3349e-60d5-4aeb-857e-f7727b690f32)
 
@@ -160,7 +160,7 @@ Drücke `;`, während die Kürzel angezeigt werden, um in den Rastermodus zu wec
 
 ![Das Installationsprogramm von Neverclick unter Windows](https://github.com/user-attachments/assets/9a4b6992-48b6-44b5-a7a1-70c880409afa)
 
-#### 3. Prüfe, ob alles funktioniert: Drücke `Strg` + `Eingabe`, um das Linksklick-Werkzeug zu aktivieren.
+#### 3. Prüfe, ob alles funktioniert: Drücke <kbd>Strg</kbd> + <kbd>Eingabe</kbd>, um das Linksklick-Werkzeug zu aktivieren.
 
 #### 4. Öffne das Konfigurationsfenster über das Symbol im Infobereich.
 

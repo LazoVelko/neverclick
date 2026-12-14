@@ -28,30 +28,30 @@ https://github.com/user-attachments/assets/5ae876be-0f65-40cd-8355-5e26ee2f0faa
 
 ### Mode fenêtre et mode plein écran
 
-Appuyez sur `Tab` pour basculer entre le mode fenêtre et le mode plein écran.
+Appuyez sur <kbd>Tab</kbd> pour basculer entre le mode fenêtre et le mode plein écran.
 
 https://github.com/user-attachments/assets/3e36e752-6b12-40b6-bc3a-bfdb928aecdc
 
 ### Passez facilement d'une fenêtre à l'autre.
 
-Utilisez `Maj` + `W`/`A`/`S`/`D` pour passer d'une fenêtre à l'autre en mode fenêtre.
+Utilisez <kbd>Maj</kbd> + <kbd>W</kbd>/<kbd>A</kbd>/<kbd>S</kbd>/<kbd>D</kbd> pour passer d'une fenêtre à l'autre en mode fenêtre.
 
 https://github.com/user-attachments/assets/0d8f1f6d-286b-4d5e-95c0-f869d306cff4
 
 ### Autres façons de changer de fenêtre :
 
-- Utilisez `Maj` + `Q` et `Maj` + `E` pour parcourir les fenêtres qui se chevauchent.
-- Utilisez `Maj` + `Z` pour passer à la fenêtre située derrière la fenêtre active.
+- Utilisez <kbd>Maj</kbd> + <kbd>Q</kbd> et <kbd>Maj</kbd> + <kbd>E</kbd> pour parcourir les fenêtres qui se chevauchent.
+- Utilisez <kbd>Maj</kbd> + <kbd>Z</kbd> pour passer à la fenêtre située derrière la fenêtre active.
 
 ### Allez au début ou à la fin d'un mot.
 
-Utilisez les touches fléchées (ou `Maj` + `J` `I` `L` `K`) pour aligner la cible sur le bord du cadre de délimitation.
+Utilisez les touches fléchées (ou <kbd>Maj</kbd> + <kbd>J</kbd> <kbd>I</kbd> <kbd>L</kbd> <kbd>K</kbd>) pour aligner la cible sur le bord du cadre de délimitation.
 
 https://github.com/user-attachments/assets/5c8559fe-598c-4c3f-89a5-22b54eb4a132
 
 ### Cliquez n'importe où entre les deux.
 
-Appuyez sur une touche de la rangée des chiffres (`1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`) pour placer la cible.
+Appuyez sur une touche de la rangée des chiffres (<kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd>, <kbd>4</kbd>, <kbd>5</kbd>, <kbd>6</kbd>, <kbd>7</kbd>, <kbd>8</kbd>, <kbd>9</kbd>) pour placer la cible.
 
 https://github.com/user-attachments/assets/e0d03e62-65cf-4a60-9720-07225389f57f
 
@@ -63,15 +63,15 @@ https://github.com/user-attachments/assets/e33928f0-ca8a-486e-a02f-10b82e8c3a08
 
 ### Sélectionnez plusieurs étiquettes à la fois.
 
-Appuyez sur `Ctrl` + `D` pour passer en mode sélection double et sélectionner 2 étiquettes.
+Appuyez sur <kbd>Ctrl</kbd> + <kbd>D</kbd> pour passer en mode sélection double et sélectionner 2 étiquettes.
 
-Appuyez sur `Ctrl` + `M` pour passer en mode sélection multiple et sélectionner plusieurs étiquettes. Appuyez sur `Entrée` pour terminer.
+Appuyez sur <kbd>Ctrl</kbd> + <kbd>M</kbd> pour passer en mode sélection multiple et sélectionner plusieurs étiquettes. Appuyez sur <kbd>Entrée</kbd> pour terminer.
 
 https://github.com/user-attachments/assets/4c1843ac-636d-4a00-a9be-3ead30fca65f
 
 ### Sélectionnez des étiquettes le long d'un tracé.
 
-Appuyez sur `Ctrl` + `P` pour passer en mode sélection par tracé. Sélectionnez 2 étiquettes ou plus. Toutes les étiquettes situées entre elles sont sélectionnées automatiquement. Appuyez sur `Entrée` pour terminer.
+Appuyez sur <kbd>Ctrl</kbd> + <kbd>P</kbd> pour passer en mode sélection par tracé. Sélectionnez 2 étiquettes ou plus. Toutes les étiquettes situées entre elles sont sélectionnées automatiquement. Appuyez sur <kbd>Entrée</kbd> pour terminer.
 
 https://github.com/user-attachments/assets/d325c2aa-931a-4977-bdd5-2686000cd399
 
@@ -142,13 +142,13 @@ La Vision de Neverclick est le mode de vision par défaut.
 
 Clairvoyance est une bonne solution de secours pour la Vision de Neverclick.
 
-Appuyez sur `[` lorsque les étiquettes sont affichées pour passer en mode clairvoyance.
+Appuyez sur <kbd>[</kbd> lorsque les étiquettes sont affichées pour passer en mode clairvoyance.
 
 ![Le mode clairvoyance détecte les éléments d'interface à l'aide des API d'accessibilité du système d'exploitation](https://github.com/user-attachments/assets/4e951f3d-8bf8-4a4e-9b23-83a5e6be7e85)
 
 Le **mode grille** répartit les étiquettes de façon régulière sur l'écran. Il est utile pour cliquer dans les zones vides, par exemple pour faire un clic droit sur le bureau.
 
-Appuyez sur `;` lorsque les étiquettes sont affichées pour passer en mode grille.
+Appuyez sur <kbd>;</kbd> lorsque les étiquettes sont affichées pour passer en mode grille.
 
 ![Le mode grille répartit les étiquettes de façon régulière sur l'écran pour cliquer dans les zones vides](https://github.com/user-attachments/assets/e4e3349e-60d5-4aeb-857e-f7727b690f32)
 
@@ -160,7 +160,7 @@ Appuyez sur `;` lorsque les étiquettes sont affichées pour passer en mode gril
 
 ![Le programme d'installation de Neverclick sous Windows](https://github.com/user-attachments/assets/9a4b6992-48b6-44b5-a7a1-70c880409afa)
 
-#### 3. Vérifiez qu'il fonctionne en appuyant sur `Ctrl` + `Entrée` pour activer l'Outil de clic gauche.
+#### 3. Vérifiez qu'il fonctionne en appuyant sur <kbd>Ctrl</kbd> + <kbd>Entrée</kbd> pour activer l'Outil de clic gauche.
 
 #### 4. Ouvrez la fenêtre de configuration depuis l'icône de la barre d'état système.
 

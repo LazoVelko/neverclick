@@ -28,30 +28,30 @@ https://github.com/user-attachments/assets/5ae876be-0f65-40cd-8355-5e26ee2f0faa
 
 ### 창 모드와 전체 화면 모드
 
-`Tab`을 누르면 창 모드와 전체 화면 모드가 전환됩니다.
+<kbd>Tab</kbd>을 누르면 창 모드와 전체 화면 모드가 전환됩니다.
 
 https://github.com/user-attachments/assets/3e36e752-6b12-40b6-bc3a-bfdb928aecdc
 
 ### 창을 쉽게 전환할 수 있습니다.
 
-창 모드에서 `Shift` + `W`/`A`/`S`/`D`로 창을 전환하세요.
+창 모드에서 <kbd>Shift</kbd> + <kbd>W</kbd>/<kbd>A</kbd>/<kbd>S</kbd>/<kbd>D</kbd>로 창을 전환하세요.
 
 https://github.com/user-attachments/assets/0d8f1f6d-286b-4d5e-95c0-f869d306cff4
 
 ### 창을 전환하는 다른 방법:
 
-- `Shift` + `Q`와 `Shift` + `E`로 겹쳐 있는 창을 차례로 전환합니다.
-- `Shift` + `Z`로 현재 활성 창 뒤에 있는 창으로 전환합니다.
+- <kbd>Shift</kbd> + <kbd>Q</kbd>와 <kbd>Shift</kbd> + <kbd>E</kbd>로 겹쳐 있는 창을 차례로 전환합니다.
+- <kbd>Shift</kbd> + <kbd>Z</kbd>로 현재 활성 창 뒤에 있는 창으로 전환합니다.
 
 ### 단어의 처음이나 끝으로 이동할 수 있습니다.
 
-화살표 키(또는 `Shift` + `J` `I` `L` `K`)로 타깃을 경계 상자의 가장자리에 맞춥니다.
+화살표 키(또는 <kbd>Shift</kbd> + <kbd>J</kbd> <kbd>I</kbd> <kbd>L</kbd> <kbd>K</kbd>)로 타깃을 경계 상자의 가장자리에 맞춥니다.
 
 https://github.com/user-attachments/assets/5c8559fe-598c-4c3f-89a5-22b54eb4a132
 
 ### 그 사이 어디든 클릭할 수 있습니다.
 
-숫자 행의 키(`1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`)를 눌러 타깃의 위치를 정하세요.
+숫자 행의 키(<kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd>, <kbd>4</kbd>, <kbd>5</kbd>, <kbd>6</kbd>, <kbd>7</kbd>, <kbd>8</kbd>, <kbd>9</kbd>)를 눌러 타깃의 위치를 정하세요.
 
 https://github.com/user-attachments/assets/e0d03e62-65cf-4a60-9720-07225389f57f
 
@@ -63,15 +63,15 @@ https://github.com/user-attachments/assets/e33928f0-ca8a-486e-a02f-10b82e8c3a08
 
 ### 여러 레이블을 한 번에 선택할 수 있습니다.
 
-`Ctrl` + `D`를 누르면 2개 선택 모드로 들어가 레이블 2개를 선택할 수 있습니다.
+<kbd>Ctrl</kbd> + <kbd>D</kbd>를 누르면 2개 선택 모드로 들어가 레이블 2개를 선택할 수 있습니다.
 
-`Ctrl` + `M`을 누르면 다중 선택 모드로 들어가 여러 레이블을 선택할 수 있습니다. `Enter`를 눌러 마치세요.
+<kbd>Ctrl</kbd> + <kbd>M</kbd>을 누르면 다중 선택 모드로 들어가 여러 레이블을 선택할 수 있습니다. <kbd>Enter</kbd>를 눌러 마치세요.
 
 https://github.com/user-attachments/assets/4c1843ac-636d-4a00-a9be-3ead30fca65f
 
 ### 경로를 따라 레이블을 선택할 수 있습니다.
 
-`Ctrl` + `P`를 누르면 경로 선택 모드로 들어갑니다. 레이블을 2개 이상 선택하세요. 그 사이의 레이블이 모두 자동으로 선택됩니다. `Enter`를 눌러 마치세요.
+<kbd>Ctrl</kbd> + <kbd>P</kbd>를 누르면 경로 선택 모드로 들어갑니다. 레이블을 2개 이상 선택하세요. 그 사이의 레이블이 모두 자동으로 선택됩니다. <kbd>Enter</kbd>를 눌러 마치세요.
 
 https://github.com/user-attachments/assets/d325c2aa-931a-4977-bdd5-2686000cd399
 
@@ -142,13 +142,13 @@ Neverclick 비전은 기본 비전 모드입니다.
 
 천리안은 Neverclick 비전의 보조 수단으로 좋습니다.
 
-레이블이 표시된 상태에서 `[`를 누르면 천리안 모드로 전환됩니다.
+레이블이 표시된 상태에서 <kbd>[</kbd>를 누르면 천리안 모드로 전환됩니다.
 
 ![운영 체제의 접근성 API로 UI 요소를 감지하는 천리안 모드](https://github.com/user-attachments/assets/4e951f3d-8bf8-4a4e-9b23-83a5e6be7e85)
 
 **격자 모드**는 레이블을 화면 전체에 고르게 배치합니다. 바탕 화면을 오른쪽 클릭할 때처럼 빈 곳을 클릭할 때 유용합니다.
 
-레이블이 표시된 상태에서 `;`을 누르면 격자 모드로 전환됩니다.
+레이블이 표시된 상태에서 <kbd>;</kbd>을 누르면 격자 모드로 전환됩니다.
 
 ![빈 곳을 클릭할 수 있도록 레이블을 화면 전체에 고르게 배치하는 격자 모드](https://github.com/user-attachments/assets/e4e3349e-60d5-4aeb-857e-f7727b690f32)
 
@@ -160,7 +160,7 @@ Neverclick 비전은 기본 비전 모드입니다.
 
 ![Windows에서 실행 중인 Neverclick 설치 프로그램](https://github.com/user-attachments/assets/9a4b6992-48b6-44b5-a7a1-70c880409afa)
 
-#### 3. `Ctrl` + `Enter`를 눌러 왼쪽 클릭 도구를 활성화해서 잘 동작하는지 확인하세요.
+#### 3. <kbd>Ctrl</kbd> + <kbd>Enter</kbd>를 눌러 왼쪽 클릭 도구를 활성화해서 잘 동작하는지 확인하세요.
 
 #### 4. 시스템 트레이 아이콘에서 설정 창을 여세요.
 

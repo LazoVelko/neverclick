@@ -28,30 +28,30 @@ https://github.com/user-attachments/assets/5ae876be-0f65-40cd-8355-5e26ee2f0faa
 
 ### 窗口模式与全屏模式
 
-按 `Tab` 在窗口模式和全屏模式之间切换。
+按 <kbd>Tab</kbd> 在窗口模式和全屏模式之间切换。
 
 https://github.com/user-attachments/assets/3e36e752-6b12-40b6-bc3a-bfdb928aecdc
 
 ### 轻松切换窗口。
 
-在窗口模式下，使用 `Shift` + `W`/`A`/`S`/`D` 切换窗口。
+在窗口模式下，使用 <kbd>Shift</kbd> + <kbd>W</kbd>/<kbd>A</kbd>/<kbd>S</kbd>/<kbd>D</kbd> 切换窗口。
 
 https://github.com/user-attachments/assets/0d8f1f6d-286b-4d5e-95c0-f869d306cff4
 
 ### 切换窗口的其他方式：
 
-- 使用 `Shift` + `Q` 和 `Shift` + `E` 在重叠的窗口之间循环切换。
-- 使用 `Shift` + `Z` 切换到当前活动窗口后面的窗口。
+- 使用 <kbd>Shift</kbd> + <kbd>Q</kbd> 和 <kbd>Shift</kbd> + <kbd>E</kbd> 在重叠的窗口之间循环切换。
+- 使用 <kbd>Shift</kbd> + <kbd>Z</kbd> 切换到当前活动窗口后面的窗口。
 
 ### 跳到单词的开头或结尾。
 
-使用方向键（或 `Shift` + `J` `I` `L` `K`）将目标点对齐到边界框的边缘。
+使用方向键（或 <kbd>Shift</kbd> + <kbd>J</kbd> <kbd>I</kbd> <kbd>L</kbd> <kbd>K</kbd>）将目标点对齐到边界框的边缘。
 
 https://github.com/user-attachments/assets/5c8559fe-598c-4c3f-89a5-22b54eb4a132
 
 ### 点击两者之间的任意位置。
 
-按数字行的按键（`1`、`2`、`3`、`4`、`5`、`6`、`7`、`8`、`9`）来定位目标点。
+按数字行的按键（<kbd>1</kbd>、<kbd>2</kbd>、<kbd>3</kbd>、<kbd>4</kbd>、<kbd>5</kbd>、<kbd>6</kbd>、<kbd>7</kbd>、<kbd>8</kbd>、<kbd>9</kbd>）来定位目标点。
 
 https://github.com/user-attachments/assets/e0d03e62-65cf-4a60-9720-07225389f57f
 
@@ -63,15 +63,15 @@ https://github.com/user-attachments/assets/e33928f0-ca8a-486e-a02f-10b82e8c3a08
 
 ### 一次选择多个标签。
 
-按 `Ctrl` + `D` 进入双选模式，选择 2 个标签。
+按 <kbd>Ctrl</kbd> + <kbd>D</kbd> 进入双选模式，选择 2 个标签。
 
-按 `Ctrl` + `M` 进入多选模式，选择多个标签。按 `Enter` 完成。
+按 <kbd>Ctrl</kbd> + <kbd>M</kbd> 进入多选模式，选择多个标签。按 <kbd>Enter</kbd> 完成。
 
 https://github.com/user-attachments/assets/4c1843ac-636d-4a00-a9be-3ead30fca65f
 
 ### 沿路径选择标签。
 
-按 `Ctrl` + `P` 进入路径选择模式。选择 2 个或更多标签，它们之间的所有标签会被自动选中。按 `Enter` 完成。
+按 <kbd>Ctrl</kbd> + <kbd>P</kbd> 进入路径选择模式。选择 2 个或更多标签，它们之间的所有标签会被自动选中。按 <kbd>Enter</kbd> 完成。
 
 https://github.com/user-attachments/assets/d325c2aa-931a-4977-bdd5-2686000cd399
 
@@ -142,13 +142,13 @@ Neverclick 视觉是默认的视觉模式。
 
 千里眼很适合作为 Neverclick 视觉的后备方案。
 
-在标签显示时按 `[` 切换到千里眼模式。
+在标签显示时按 <kbd>[</kbd> 切换到千里眼模式。
 
 ![千里眼模式通过操作系统的辅助功能 API 检测 UI 元素](https://github.com/user-attachments/assets/4e951f3d-8bf8-4a4e-9b23-83a5e6be7e85)
 
 **网格模式**将标签均匀地分布在整个屏幕上。它适合点击空白区域，例如右键单击桌面。
 
-在标签显示时按 `;` 切换到网格模式。
+在标签显示时按 <kbd>;</kbd> 切换到网格模式。
 
 ![网格模式将标签均匀地分布在整个屏幕上，便于点击空白区域](https://github.com/user-attachments/assets/e4e3349e-60d5-4aeb-857e-f7727b690f32)
 
@@ -160,7 +160,7 @@ Neverclick 视觉是默认的视觉模式。
 
 ![在 Windows 上运行的 Neverclick 安装程序](https://github.com/user-attachments/assets/9a4b6992-48b6-44b5-a7a1-70c880409afa)
 
-#### 3. 按 `Ctrl` + `Enter` 激活左键单击工具，确认它可以正常工作。
+#### 3. 按 <kbd>Ctrl</kbd> + <kbd>Enter</kbd> 激活左键单击工具，确认它可以正常工作。
 
 #### 4. 通过系统托盘图标打开设置窗口。
 

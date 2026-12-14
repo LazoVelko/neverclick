@@ -28,30 +28,30 @@ https://github.com/user-attachments/assets/5ae876be-0f65-40cd-8355-5e26ee2f0faa
 
 ### Modo janela e modo tela cheia
 
-Pressione `Tab` para alternar entre o modo janela e o modo tela cheia.
+Pressione <kbd>Tab</kbd> para alternar entre o modo janela e o modo tela cheia.
 
 https://github.com/user-attachments/assets/3e36e752-6b12-40b6-bc3a-bfdb928aecdc
 
 ### Alterne entre janelas com facilidade.
 
-Use `Shift` + `W`/`A`/`S`/`D` para alternar entre janelas no modo janela.
+Use <kbd>Shift</kbd> + <kbd>W</kbd>/<kbd>A</kbd>/<kbd>S</kbd>/<kbd>D</kbd> para alternar entre janelas no modo janela.
 
 https://github.com/user-attachments/assets/0d8f1f6d-286b-4d5e-95c0-f869d306cff4
 
 ### Outras formas de alternar entre janelas:
 
-- Use `Shift` + `Q` e `Shift` + `E` para percorrer as janelas sobrepostas.
-- Use `Shift` + `Z` para ir para a janela que está atrás da janela ativa.
+- Use <kbd>Shift</kbd> + <kbd>Q</kbd> e <kbd>Shift</kbd> + <kbd>E</kbd> para percorrer as janelas sobrepostas.
+- Use <kbd>Shift</kbd> + <kbd>Z</kbd> para ir para a janela que está atrás da janela ativa.
 
 ### Vá para o início ou o fim de uma palavra.
 
-Use as teclas de seta (ou `Shift` + `J` `I` `L` `K`) para encaixar o alvo na borda da caixa delimitadora.
+Use as teclas de seta (ou <kbd>Shift</kbd> + <kbd>J</kbd> <kbd>I</kbd> <kbd>L</kbd> <kbd>K</kbd>) para encaixar o alvo na borda da caixa delimitadora.
 
 https://github.com/user-attachments/assets/5c8559fe-598c-4c3f-89a5-22b54eb4a132
 
 ### Clique em qualquer ponto intermediário.
 
-Pressione uma tecla da fileira de números (`1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`) para posicionar o alvo.
+Pressione uma tecla da fileira de números (<kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd>, <kbd>4</kbd>, <kbd>5</kbd>, <kbd>6</kbd>, <kbd>7</kbd>, <kbd>8</kbd>, <kbd>9</kbd>) para posicionar o alvo.
 
 https://github.com/user-attachments/assets/e0d03e62-65cf-4a60-9720-07225389f57f
 
@@ -63,15 +63,15 @@ https://github.com/user-attachments/assets/e33928f0-ca8a-486e-a02f-10b82e8c3a08
 
 ### Selecione vários rótulos de uma vez.
 
-Pressione `Ctrl` + `D` para entrar no modo de seleção dupla e selecionar 2 rótulos.
+Pressione <kbd>Ctrl</kbd> + <kbd>D</kbd> para entrar no modo de seleção dupla e selecionar 2 rótulos.
 
-Pressione `Ctrl` + `M` para entrar no modo de seleção múltipla e selecionar vários rótulos. Pressione `Enter` para concluir.
+Pressione <kbd>Ctrl</kbd> + <kbd>M</kbd> para entrar no modo de seleção múltipla e selecionar vários rótulos. Pressione <kbd>Enter</kbd> para concluir.
 
 https://github.com/user-attachments/assets/4c1843ac-636d-4a00-a9be-3ead30fca65f
 
 ### Selecione rótulos ao longo de um caminho.
 
-Pressione `Ctrl` + `P` para entrar no modo de seleção por caminho. Selecione 2 ou mais rótulos. Todos os rótulos entre eles são selecionados automaticamente. Pressione `Enter` para concluir.
+Pressione <kbd>Ctrl</kbd> + <kbd>P</kbd> para entrar no modo de seleção por caminho. Selecione 2 ou mais rótulos. Todos os rótulos entre eles são selecionados automaticamente. Pressione <kbd>Enter</kbd> para concluir.
 
 https://github.com/user-attachments/assets/d325c2aa-931a-4977-bdd5-2686000cd399
 
@@ -142,13 +142,13 @@ A **Clarividência** usa as APIs de acessibilidade do sistema operacional para e
 
 A Clarividência é uma boa alternativa de reserva para a Visão do Neverclick.
 
-Pressione `[` enquanto os rótulos estão na tela para mudar para o modo clarividência.
+Pressione <kbd>[</kbd> enquanto os rótulos estão na tela para mudar para o modo clarividência.
 
 ![O modo clarividência detecta elementos da interface pelas APIs de acessibilidade do sistema operacional](https://github.com/user-attachments/assets/4e951f3d-8bf8-4a4e-9b23-83a5e6be7e85)
 
 O **modo grade** distribui os rótulos de maneira uniforme pela tela. É útil para clicar em áreas vazias, como clicar com o botão direito na área de trabalho.
 
-Pressione `;` enquanto os rótulos estão na tela para mudar para o modo grade.
+Pressione <kbd>;</kbd> enquanto os rótulos estão na tela para mudar para o modo grade.
 
 ![O modo grade distribui os rótulos de maneira uniforme pela tela para clicar em áreas vazias](https://github.com/user-attachments/assets/e4e3349e-60d5-4aeb-857e-f7727b690f32)
 
@@ -160,7 +160,7 @@ Pressione `;` enquanto os rótulos estão na tela para mudar para o modo grade.
 
 ![O instalador do Neverclick no Windows](https://github.com/user-attachments/assets/9a4b6992-48b6-44b5-a7a1-70c880409afa)
 
-#### 3. Confirme que funciona: pressione `Ctrl` + `Enter` para ativar a Ferramenta de clique esquerdo.
+#### 3. Confirme que funciona: pressione <kbd>Ctrl</kbd> + <kbd>Enter</kbd> para ativar a Ferramenta de clique esquerdo.
 
 #### 4. Abra a janela de configuração pelo ícone da bandeja do sistema.
 

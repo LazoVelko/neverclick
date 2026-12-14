@@ -28,30 +28,30 @@ https://github.com/user-attachments/assets/5ae876be-0f65-40cd-8355-5e26ee2f0faa
 
 ### ウィンドウモードとフルスクリーンモード
 
-`Tab` を押すと、ウィンドウモードとフルスクリーンモードが切り替わります。
+<kbd>Tab</kbd> を押すと、ウィンドウモードとフルスクリーンモードが切り替わります。
 
 https://github.com/user-attachments/assets/3e36e752-6b12-40b6-bc3a-bfdb928aecdc
 
 ### ウィンドウを簡単に切り替えられます。
 
-ウィンドウモードでは、`Shift` + `W`/`A`/`S`/`D` でウィンドウを切り替えます。
+ウィンドウモードでは、<kbd>Shift</kbd> + <kbd>W</kbd>/<kbd>A</kbd>/<kbd>S</kbd>/<kbd>D</kbd> でウィンドウを切り替えます。
 
 https://github.com/user-attachments/assets/0d8f1f6d-286b-4d5e-95c0-f869d306cff4
 
 ### ウィンドウを切り替えるその他の方法:
 
-- `Shift` + `Q` と `Shift` + `E` で、重なっているウィンドウを順に切り替えます。
-- `Shift` + `Z` で、アクティブなウィンドウの後ろにあるウィンドウに切り替えます。
+- <kbd>Shift</kbd> + <kbd>Q</kbd> と <kbd>Shift</kbd> + <kbd>E</kbd> で、重なっているウィンドウを順に切り替えます。
+- <kbd>Shift</kbd> + <kbd>Z</kbd> で、アクティブなウィンドウの後ろにあるウィンドウに切り替えます。
 
 ### 単語の先頭や末尾に移動できます。
 
-矢印キー (または `Shift` + `J` `I` `L` `K`) で、ターゲットをバウンディングボックスの端にスナップします。
+矢印キー (または <kbd>Shift</kbd> + <kbd>J</kbd> <kbd>I</kbd> <kbd>L</kbd> <kbd>K</kbd>) で、ターゲットをバウンディングボックスの端にスナップします。
 
 https://github.com/user-attachments/assets/5c8559fe-598c-4c3f-89a5-22b54eb4a132
 
 ### その間のどこでもクリックできます。
 
-数字キー (`1`、`2`、`3`、`4`、`5`、`6`、`7`、`8`、`9`) を押して、ターゲットの位置を決めます。
+数字キー (<kbd>1</kbd>、<kbd>2</kbd>、<kbd>3</kbd>、<kbd>4</kbd>、<kbd>5</kbd>、<kbd>6</kbd>、<kbd>7</kbd>、<kbd>8</kbd>、<kbd>9</kbd>) を押して、ターゲットの位置を決めます。
 
 https://github.com/user-attachments/assets/e0d03e62-65cf-4a60-9720-07225389f57f
 
@@ -63,15 +63,15 @@ https://github.com/user-attachments/assets/e33928f0-ca8a-486e-a02f-10b82e8c3a08
 
 ### 複数のラベルを一度に選択できます。
 
-`Ctrl` + `D` を押すと 2 点選択モードになり、ラベルを 2 つ選択できます。
+<kbd>Ctrl</kbd> + <kbd>D</kbd> を押すと 2 点選択モードになり、ラベルを 2 つ選択できます。
 
-`Ctrl` + `M` を押すと複数選択モードになり、複数のラベルを選択できます。`Enter` を押して完了します。
+<kbd>Ctrl</kbd> + <kbd>M</kbd> を押すと複数選択モードになり、複数のラベルを選択できます。<kbd>Enter</kbd> を押して完了します。
 
 https://github.com/user-attachments/assets/4c1843ac-636d-4a00-a9be-3ead30fca65f
 
 ### 経路に沿ってラベルを選択できます。
 
-`Ctrl` + `P` を押すと経路選択モードになります。ラベルを 2 つ以上選択してください。その間にあるラベルはすべて自動的に選択されます。`Enter` を押して完了します。
+<kbd>Ctrl</kbd> + <kbd>P</kbd> を押すと経路選択モードになります。ラベルを 2 つ以上選択してください。その間にあるラベルはすべて自動的に選択されます。<kbd>Enter</kbd> を押して完了します。
 
 https://github.com/user-attachments/assets/d325c2aa-931a-4977-bdd5-2686000cd399
 
@@ -142,13 +142,13 @@ Neverclick ビジョンは既定のビジョンモードです。
 
 クレアボヤンスは、Neverclick ビジョンの予備として役立ちます。
 
-ラベルの表示中に `[` を押すと、クレアボヤンスモードに切り替わります。
+ラベルの表示中に <kbd>[</kbd> を押すと、クレアボヤンスモードに切り替わります。
 
 ![オペレーティングシステムのアクセシビリティ API で UI 要素を検出するクレアボヤンスモード](https://github.com/user-attachments/assets/4e951f3d-8bf8-4a4e-9b23-83a5e6be7e85)
 
 **グリッドモード**は、ラベルを画面全体に等間隔で並べます。デスクトップの右クリックなど、何もない場所をクリックするのに便利です。
 
-ラベルの表示中に `;` を押すと、グリッドモードに切り替わります。
+ラベルの表示中に <kbd>;</kbd> を押すと、グリッドモードに切り替わります。
 
 ![何もない場所をクリックできるよう、ラベルを画面全体に等間隔で並べるグリッドモード](https://github.com/user-attachments/assets/e4e3349e-60d5-4aeb-857e-f7727b690f32)
 
@@ -160,7 +160,7 @@ Neverclick ビジョンは既定のビジョンモードです。
 
 ![Windows で実行中の Neverclick インストーラー](https://github.com/user-attachments/assets/9a4b6992-48b6-44b5-a7a1-70c880409afa)
 
-#### 3. `Ctrl` + `Enter` を押して左クリックツールを起動し、動作を確認します。
+#### 3. <kbd>Ctrl</kbd> + <kbd>Enter</kbd> を押して左クリックツールを起動し、動作を確認します。
 
 #### 4. システムトレイアイコンから設定ウィンドウを開きます。
 

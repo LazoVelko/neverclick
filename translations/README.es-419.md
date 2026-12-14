@@ -28,30 +28,30 @@ https://github.com/user-attachments/assets/5ae876be-0f65-40cd-8355-5e26ee2f0faa
 
 ### Modo ventana y modo pantalla completa
 
-Presiona `Tab` para alternar entre el modo ventana y el modo pantalla completa.
+Presiona <kbd>Tab</kbd> para alternar entre el modo ventana y el modo pantalla completa.
 
 https://github.com/user-attachments/assets/3e36e752-6b12-40b6-bc3a-bfdb928aecdc
 
 ### Cambia de ventana fácilmente.
 
-Usa `Mayús` + `W`/`A`/`S`/`D` para cambiar de ventana en el modo ventana.
+Usa <kbd>Mayús</kbd> + <kbd>W</kbd>/<kbd>A</kbd>/<kbd>S</kbd>/<kbd>D</kbd> para cambiar de ventana en el modo ventana.
 
 https://github.com/user-attachments/assets/0d8f1f6d-286b-4d5e-95c0-f869d306cff4
 
 ### Otras formas de cambiar de ventana:
 
-- Usa `Mayús` + `Q` y `Mayús` + `E` para recorrer las ventanas superpuestas.
-- Usa `Mayús` + `Z` para pasar a la ventana que está detrás de la ventana activa.
+- Usa <kbd>Mayús</kbd> + <kbd>Q</kbd> y <kbd>Mayús</kbd> + <kbd>E</kbd> para recorrer las ventanas superpuestas.
+- Usa <kbd>Mayús</kbd> + <kbd>Z</kbd> para pasar a la ventana que está detrás de la ventana activa.
 
 ### Salta al principio o al final de una palabra.
 
-Usa las teclas de flecha (o `Mayús` + `J` `I` `L` `K`) para ajustar el objetivo al borde del cuadro delimitador.
+Usa las teclas de flecha (o <kbd>Mayús</kbd> + <kbd>J</kbd> <kbd>I</kbd> <kbd>L</kbd> <kbd>K</kbd>) para ajustar el objetivo al borde del cuadro delimitador.
 
 https://github.com/user-attachments/assets/5c8559fe-598c-4c3f-89a5-22b54eb4a132
 
 ### Haz clic en cualquier punto intermedio.
 
-Presiona una tecla de la fila numérica (`1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`) para colocar el objetivo.
+Presiona una tecla de la fila numérica (<kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd>, <kbd>4</kbd>, <kbd>5</kbd>, <kbd>6</kbd>, <kbd>7</kbd>, <kbd>8</kbd>, <kbd>9</kbd>) para colocar el objetivo.
 
 https://github.com/user-attachments/assets/e0d03e62-65cf-4a60-9720-07225389f57f
 
@@ -63,15 +63,15 @@ https://github.com/user-attachments/assets/e33928f0-ca8a-486e-a02f-10b82e8c3a08
 
 ### Selecciona varias etiquetas a la vez.
 
-Presiona `Ctrl` + `D` para entrar en el modo de selección doble y seleccionar 2 etiquetas.
+Presiona <kbd>Ctrl</kbd> + <kbd>D</kbd> para entrar en el modo de selección doble y seleccionar 2 etiquetas.
 
-Presiona `Ctrl` + `M` para entrar en el modo de selección múltiple y seleccionar varias etiquetas. Presiona `Entrar` para terminar.
+Presiona <kbd>Ctrl</kbd> + <kbd>M</kbd> para entrar en el modo de selección múltiple y seleccionar varias etiquetas. Presiona <kbd>Entrar</kbd> para terminar.
 
 https://github.com/user-attachments/assets/4c1843ac-636d-4a00-a9be-3ead30fca65f
 
 ### Selecciona etiquetas a lo largo de un trazado.
 
-Presiona `Ctrl` + `P` para entrar en el modo de selección por trazado. Selecciona 2 o más etiquetas. Todas las etiquetas que queden entre ellas se seleccionan automáticamente. Presiona `Entrar` para terminar.
+Presiona <kbd>Ctrl</kbd> + <kbd>P</kbd> para entrar en el modo de selección por trazado. Selecciona 2 o más etiquetas. Todas las etiquetas que queden entre ellas se seleccionan automáticamente. Presiona <kbd>Entrar</kbd> para terminar.
 
 https://github.com/user-attachments/assets/d325c2aa-931a-4977-bdd5-2686000cd399
 
@@ -142,13 +142,13 @@ La Visión de Neverclick es el modo de visión predeterminado.
 
 Clarividencia es un buen respaldo para la Visión de Neverclick.
 
-Presiona `[` mientras se muestran las etiquetas para cambiar al modo clarividencia.
+Presiona <kbd>[</kbd> mientras se muestran las etiquetas para cambiar al modo clarividencia.
 
 ![El modo clarividencia detecta elementos de la interfaz mediante las API de accesibilidad del sistema operativo](https://github.com/user-attachments/assets/4e951f3d-8bf8-4a4e-9b23-83a5e6be7e85)
 
 El **modo cuadrícula** reparte las etiquetas de manera uniforme por la pantalla. Sirve para hacer clic en zonas vacías, por ejemplo para hacer clic derecho en el escritorio.
 
-Presiona `;` mientras se muestran las etiquetas para cambiar al modo cuadrícula.
+Presiona <kbd>;</kbd> mientras se muestran las etiquetas para cambiar al modo cuadrícula.
 
 ![El modo cuadrícula reparte las etiquetas de manera uniforme por la pantalla para hacer clic en zonas vacías](https://github.com/user-attachments/assets/e4e3349e-60d5-4aeb-857e-f7727b690f32)
 
@@ -160,7 +160,7 @@ Presiona `;` mientras se muestran las etiquetas para cambiar al modo cuadrícula
 
 ![El instalador de Neverclick en Windows](https://github.com/user-attachments/assets/9a4b6992-48b6-44b5-a7a1-70c880409afa)
 
-#### 3. Comprueba que funciona: presiona `Ctrl` + `Entrar` para activar la Herramienta de clic izquierdo.
+#### 3. Comprueba que funciona: presiona <kbd>Ctrl</kbd> + <kbd>Entrar</kbd> para activar la Herramienta de clic izquierdo.
 
 #### 4. Abre la ventana de configuración desde el icono de la bandeja del sistema.
 

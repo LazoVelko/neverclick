@@ -1,5 +1,9 @@
 <div align="center">
 
+<sup>[English](../README.md) ｜ [Deutsch](README.de.md) ｜ [Español](README.es-419.md) ｜ [Français](README.fr.md) ｜ [日本語](README.ja.md) ｜ **한국어** ｜ [Português (Brasil)](README.pt-BR.md) ｜ [Русский](README.ru.md) ｜ [简体中文](README.zh-Hans.md)</sup>
+
+<br/>
+
 <div align="center">
   <a href="https://neverclick.com">
     <img width="100" alt="Neverclick 로고" src="https://github.com/user-attachments/assets/bcfc6210-e8ae-4d14-880f-025a15c2abbd" />
@@ -8,11 +12,9 @@
 
 # Neverclick
 
-[다운로드](https://www.neverclick.com/) • [문서](https://www.neverclick.com/docs) • [Discord](https://discord.gg/mJQ3KpsqP9) • [Twitter/X](https://x.com/LazoVelko) • [Reddit](https://www.reddit.com/r/neverclick/)
+<strong>Neverclick은 키보드로 마우스 동작을 수행하는 데스크톱 애플리케이션입니다.</strong>
 
-[English](../README.md) · [Deutsch](README.de.md) · [Español](README.es-419.md) · [Français](README.fr.md) · [日本語](README.ja.md) · **한국어** · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [简体中文](README.zh-Hans.md)
-
-Neverclick은 키보드로 마우스 동작을 수행하는 데스크톱 애플리케이션입니다.
+[다운로드](https://www.neverclick.com/) ｜ [문서](https://www.neverclick.com/docs) ｜ [Discord](https://discord.gg/mJQ3KpsqP9) ｜ [Twitter/X](https://x.com/LazoVelko) ｜ [Reddit](https://www.reddit.com/r/neverclick/)
 
 </div>
 

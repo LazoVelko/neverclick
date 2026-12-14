@@ -1,5 +1,9 @@
 <div align="center">
 
+<sup>[English](../README.md) ｜ [Deutsch](README.de.md) ｜ [Español](README.es-419.md) ｜ [Français](README.fr.md) ｜ [日本語](README.ja.md) ｜ [한국어](README.ko.md) ｜ **Português (Brasil)** ｜ [Русский](README.ru.md) ｜ [简体中文](README.zh-Hans.md)</sup>
+
+<br/>
+
 <div align="center">
   <a href="https://neverclick.com">
     <img width="100" alt="Logo do Neverclick" src="https://github.com/user-attachments/assets/bcfc6210-e8ae-4d14-880f-025a15c2abbd" />
@@ -8,11 +12,9 @@
 
 # Neverclick
 
-[Baixar](https://www.neverclick.com/) • [Documentação](https://www.neverclick.com/docs) • [Discord](https://discord.gg/mJQ3KpsqP9) • [Twitter/X](https://x.com/LazoVelko) • [Reddit](https://www.reddit.com/r/neverclick/)
+<strong>O Neverclick é um aplicativo de desktop para realizar ações do mouse com o teclado.</strong>
 
-[English](../README.md) · [Deutsch](README.de.md) · [Español](README.es-419.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Português (Brasil)** · [Русский](README.ru.md) · [简体中文](README.zh-Hans.md)
-
-O Neverclick é um aplicativo de desktop para realizar ações do mouse com o teclado.
+[Baixar](https://www.neverclick.com/) ｜ [Documentação](https://www.neverclick.com/docs) ｜ [Discord](https://discord.gg/mJQ3KpsqP9) ｜ [Twitter/X](https://x.com/LazoVelko) ｜ [Reddit](https://www.reddit.com/r/neverclick/)
 
 </div>
 

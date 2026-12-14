@@ -1,5 +1,9 @@
 <div align="center">
 
+<sup>[English](../README.md) ｜ [Deutsch](README.de.md) ｜ [Español](README.es-419.md) ｜ [Français](README.fr.md) ｜ [日本語](README.ja.md) ｜ [한국어](README.ko.md) ｜ [Português (Brasil)](README.pt-BR.md) ｜ [Русский](README.ru.md) ｜ **简体中文**</sup>
+
+<br/>
+
 <div align="center">
   <a href="https://neverclick.com">
     <img width="100" alt="Neverclick 徽标" src="https://github.com/user-attachments/assets/bcfc6210-e8ae-4d14-880f-025a15c2abbd" />
@@ -8,11 +12,9 @@
 
 # Neverclick
 
-[下载](https://www.neverclick.com/) • [文档](https://www.neverclick.com/docs) • [Discord](https://discord.gg/mJQ3KpsqP9) • [Twitter/X](https://x.com/LazoVelko) • [Reddit](https://www.reddit.com/r/neverclick/)
+<strong>Neverclick 是一款用键盘执行鼠标操作的桌面应用程序。</strong>
 
-[English](../README.md) · [Deutsch](README.de.md) · [Español](README.es-419.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · **简体中文**
-
-Neverclick 是一款用键盘执行鼠标操作的桌面应用程序。
+[下载](https://www.neverclick.com/) ｜ [文档](https://www.neverclick.com/docs) ｜ [Discord](https://discord.gg/mJQ3KpsqP9) ｜ [Twitter/X](https://x.com/LazoVelko) ｜ [Reddit](https://www.reddit.com/r/neverclick/)
 
 </div>
 
